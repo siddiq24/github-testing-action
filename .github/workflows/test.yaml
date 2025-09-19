@@ -15,4 +15,6 @@ jobs:
       - name: List files in the repository
         run: |
           ls ${{ github.workspace }}
+      - name: Running file main.go
+        run: go run main.go
       - run: echo "🍏 This job's status is ${{ job.status }}."
